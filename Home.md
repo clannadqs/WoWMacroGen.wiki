@@ -1,1 +1,1 @@
-# kkkk
+# WoW CLI Generator
